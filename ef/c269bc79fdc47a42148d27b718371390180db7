@@ -1,0 +1,19 @@
+packages/core/src/plugin/warming.ts
+  s_c9102f7b526665::t_68198b3e7b4f55 111,113
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "efc269bc79fdc47a42148d27b718371390180db7",
+  "prompts": {},
+  "sessions": {
+    "s_c9102f7b526665": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d439847d8ffeniwjZxZjH5O3BB",
+        "model": "gpt-6.2-sol@272k"
+      },
+      "human_author": "Jérôme Wirsztel <jeromewir@users.noreply.github.com>"
+    }
+  }
+}
